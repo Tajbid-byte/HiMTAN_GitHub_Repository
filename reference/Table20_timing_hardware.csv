@@ -1,0 +1,4 @@
+mode,policy,b1_median_ms,b1_p95_ms,b256_ms_per_beat,b256_beats_per_s,tf,GPU,CPU,cores
+time_cpu,fp32,7.797,8.468,6.398,156.301,2.21.0,"Tesla T4, 15360 MiB",Intel(R) Xeon(R) CPU @ 2.00GHz,4
+time_gpu_fp32,fp32,3.908,4.235,0.221,4531.942,2.21.0,"Tesla T4, 15360 MiB",Intel(R) Xeon(R) CPU @ 2.00GHz,4
+time_gpu_mixed,mixed,4.453,5.051,0.107,9330.102,2.21.0,"Tesla T4, 15360 MiB",Intel(R) Xeon(R) CPU @ 2.00GHz,4

@@ -1,0 +1,10 @@
+Baseline,HiMTAN_right_B_wrong,HiMTAN_wrong_B_right,McNemar_p,dMacroF1_pts,CI_lo,CI_hi,Holm_p
+BiLSTM_focal_s42,170,89,0.0,1.5968,0.6792,2.5711,0.0
+CNN1D_focal_s42,238,90,0.0,3.1139,2.0582,4.1735,0.0
+CNN_BiLSTM_focal_s42,175,86,0.0,1.6232,0.654,2.5296,0.0
+HiMTAN_weighted_ce_s42,196,73,0.0,2.7874,1.9226,3.7072,0.0
+ResNet1D_focal_s42,255,90,0.0,3.2837,2.2386,4.2812,0.0
+ResNet1D_weighted_ce_s42,304,91,0.0,3.4296,2.3916,4.5407,0.0
+TCN_focal_s42,100,90,0.5139,-0.1049,-0.9657,0.7748,0.5139
+TCN_weighted_ce_s42,515,96,0.0,7.09,5.9502,8.2991,0.0
+Transformer1D_focal_s42,244,93,0.0,3.1208,2.1664,4.165,0.0
